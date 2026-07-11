@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulo 00: Bienvenida y Orientación — Laboratorio Anime.js v4</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
+  <style>
+    .lab-container { max-width: 1200px; margin: 3rem auto; padding: 0 2rem; }
+    .lab-header { margin-bottom: 2.5rem; }
+    .lab-header a { color: var(--accent-primary); text-decoration: none; font-weight: 600; }
+    .lab-header h1 { font-size: 2.5rem; margin: 0.5rem 0; }
+    .card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 3rem; }
+    .example-card { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.8rem; }
+    .example-card h3 { font-size: 1.3rem; margin-bottom: 0.8rem; }
+    .demo-zone { height: 160px; display: flex; align-items: center; justify-content: center; background: var(--bg-surface); border-radius: var(--radius-sm); margin: 1.2rem 0; }
+    .box-demo { width: 56px; height: 56px; background: var(--accent-gradient); border-radius: 12px; }
+    .console-panel { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.5rem; }
+    .console-panel h3 { font-size: 1.1rem; margin-bottom: 1rem; color: var(--accent-cyan); }
+    .console-log { list-style: none; max-height: 150px; overflow-y: auto; font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+
+  <main class="lab-container">
+    <header class="lab-header">
+      <a href="../index.html">← Volver al Dashboard Central</a>
+      <h1>Módulo 00: Bienvenida y Orientación</h1>
+      <p>Laboratorio interactivo de familiarización con la API y ciclo de eventos en Anime.js v4.</p>
+    </header>
+
+    <div class="card-grid">
+      <!-- EJEMPLO SENCILLO -->
+      <section class="example-card">
+        <h3>1. Ejemplo Sencillo — Traslación Básica</h3>
+        <p>Demuestra cómo seleccionar un nodo por ID y animar su traslación y rotación.</p>
+        <div class="demo-zone">
+          <div id="caja-ejemplo-1" class="box-demo"></div>
+        </div>
+        <button id="btn-ejemplo-1" class="btn-action btn-primary">▶ Reproducir Ejemplo 1</button>
+      </section>
+
+      <!-- EJEMPLO INTERMEDIO -->
+      <section class="example-card">
+        <h3>2. Ejemplo Intermedio — Física Elástica</h3>
+        <p>Demuestra la diferencia visual de usar curvas elásticas y resortes en interfaces.</p>
+        <div class="demo-zone">
+          <div id="caja-ejemplo-2" class="box-demo" style="border-radius: 50%;"></div>
+        </div>
+        <button id="btn-ejemplo-2" class="btn-action btn-primary">▶ Reproducir Ejemplo 2</button>
+      </section>
+    </div>
+
+    <!-- PROYECTO PRÁCTICO -->
+    <section class="example-card" style="margin-bottom: 3rem;">
+      <h3>3. Proyecto Práctico — Tarjeta Interactiva de UI</h3>
+      <p>Aplica micro-interacción realista a componentes web modernos.</p>
+      <div class="demo-zone">
+        <div id="tarjeta-proyecto" style="padding: 1.5rem 3rem; background: var(--bg-card-hover); border: 1px solid var(--accent-primary); border-radius: 14px; font-weight: 700;">
+          TARJETA COMPONENTE SAAS
+        </div>
+      </div>
+      <button id="btn-proyecto" class="btn-action btn-primary">▶ Activar Interacción</button>
+    </section>
+
+    <!-- CONSOLA DE EVENTOS EN VIVO -->
+    <section class="console-panel">
+      <h3>⚡ Consola de Eventos en Tiempo Real (Lifecycle Callbacks)</h3>
+      <ul id="consola-log" class="console-log">
+        <li>Esperando ejecución de ejemplos...</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="laboratorio.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulo 16: Proyecto Final Masterclass — Laboratorio Anime.js v4</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
+  <style>
+    .lab-container { max-width: 1200px; margin: 3rem auto; padding: 0 2rem; }
+    .lab-header { margin-bottom: 2.5rem; }
+    .lab-header a { color: var(--accent-primary); text-decoration: none; font-weight: 600; }
+    .lab-header h1 { font-size: 2.5rem; margin: 0.5rem 0; }
+    .hero-masterclass { position: relative; background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 4rem 2rem; overflow: hidden; text-align: center; margin-bottom: 3rem; }
+    .hero-canvas-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; opacity: 0.6; }
+    .hero-content { position: relative; z-index: 2; max-width: 780px; margin: 0 auto; }
+    .hero-badge-final { display: inline-block; padding: 0.4rem 1rem; background: rgba(255, 71, 87, 0.15); border: 1px solid var(--accent-primary); border-radius: var(--radius-pill); font-size: 0.85rem; font-weight: 700; color: var(--accent-primary); margin-bottom: 1.5rem; }
+    .hero-titular-final { font-size: 3.2rem; font-weight: 900; line-height: 1.15; margin-bottom: 1.2rem; letter-spacing: -1px; }
+    .hero-subtitular-final { font-size: 1.2rem; color: var(--text-muted); margin-bottom: 2.5rem; }
+    .cards-final-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
+    .card-final-item { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 2rem 1.5rem; text-align: left; cursor: pointer; transition: border-color 0.2s; }
+    .card-final-item:hover { border-color: var(--accent-primary); }
+    .card-final-item h4 { font-size: 1.3rem; margin-bottom: 0.6rem; color: #fff; }
+    .card-final-item p { font-size: 0.95rem; color: var(--text-dim); }
+    .console-panel { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.5rem; }
+    .console-log { list-style: none; max-height: 150px; overflow-y: auto; font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+
+  <main class="lab-container">
+    <header class="lab-header">
+      <a href="../index.html">← Volver al Dashboard Central</a>
+      <h1>Módulo 16: Proyecto Final Masterclass</h1>
+      <p>SaaS Landing Hero interactivo integrando Timelines, Física Spring, Canvas Generativo y Callbacks.</p>
+    </header>
+
+    <!-- LANDING HERO MASTERCLASS -->
+    <section class="hero-masterclass">
+      <canvas id="canvas-hero-bg" class="hero-canvas-bg"></canvas>
+      
+      <div class="hero-content">
+        <span class="hero-badge-final">MASTERCLASS INTEGRADA — ANIME.JS V4</span>
+        <h2 class="hero-titular-final">Animaciones Web de Siguiente Nivel para UI Producción</h2>
+        <p class="hero-subtitular-final">Orquestación cinematográfica, interactividad táctil, tipografía segmentada y física hiper-realista a 60 FPS.</p>
+        
+        <div>
+          <button id="btn-replay-master" class="btn-action btn-primary">🔄 Repetir Secuencia Masterclass</button>
+        </div>
+
+        <div class="cards-final-grid">
+          <div class="card-final-item">
+            <h4>1. Timeline Sincronizado</h4>
+            <p>Cabecera, título y tarjetas montadas en orden sin retardos quemados.</p>
+          </div>
+          <div class="card-final-item">
+            <h4>2. Física Spring en Hover</h4>
+            <p>Pasa el cursor por las tarjetas para probar el rebote elástico.</p>
+          </div>
+          <div class="card-final-item">
+            <h4>3. Canvas 2D Generativo</h4>
+            <p>Partículas flotando de fondo con cálculos interpolados en memoria.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="console-panel">
+      <h3 style="color: var(--accent-cyan); margin-bottom: 1rem;">⚡ Consola de Eventos de la Masterclass Final</h3>
+      <ul id="consola-mod16" class="console-log">
+        <li>Esperando eventos de la Masterclass...</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="laboratorio.js"></script>
+</body>
+</html>

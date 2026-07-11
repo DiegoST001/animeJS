@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulo 14: WAAPI & Engine — Laboratorio Anime.js v4</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
+  <style>
+    .lab-container { max-width: 1200px; margin: 3rem auto; padding: 0 2rem; }
+    .lab-header { margin-bottom: 2.5rem; }
+    .lab-header a { color: var(--accent-primary); text-decoration: none; font-weight: 600; }
+    .lab-header h1 { font-size: 2.5rem; margin: 0.5rem 0; }
+    .card-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; margin-bottom: 3rem; }
+    .example-card { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.8rem; }
+    .demo-zone { height: 180px; display: flex; align-items: center; justify-content: space-around; background: var(--bg-surface); border-radius: var(--radius-sm); margin: 1.2rem 0; }
+    .box-demo { width: 52px; height: 52px; background: var(--accent-gradient); border-radius: 12px; }
+    .console-panel { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.5rem; }
+    .console-log { list-style: none; max-height: 150px; overflow-y: auto; font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+
+  <main class="lab-container">
+    <header class="lab-header">
+      <a href="../index.html">← Volver al Dashboard Central</a>
+      <h1>Módulo 14: WAAPI & Engine</h1>
+      <p>Laboratorio interactivo de control global del motor y ejecución GPU híbrida.</p>
+    </header>
+
+    <div class="card-grid">
+      <section class="example-card">
+        <h3>1. Control Global del Engine Loop</h3>
+        <p>Inicia múltiples transiciones en bucle y suspende/reanuda el motor global de una sola orden.</p>
+        <div class="demo-zone">
+          <div id="gpu-box-1" class="box-demo"></div>
+          <div id="gpu-box-2" class="box-demo" style="background: linear-gradient(135deg, #00d2ff, #3a7bd5);"></div>
+          <div id="gpu-box-3" class="box-demo" style="background: linear-gradient(135deg, #f9ca24, #f0932b);"></div>
+        </div>
+        <div style="display: flex; gap: 1rem;">
+          <button id="btn-lanzar-todo" class="btn-action btn-primary">▶ Iniciar Bucle Animado</button>
+          <button id="btn-suspend-engine" class="btn-action">🛑 Suspender Engine</button>
+          <button id="btn-resume-engine" class="btn-action">⚡ Reanudar Engine</button>
+        </div>
+      </section>
+    </div>
+
+    <section class="console-panel">
+      <h3 style="color: var(--accent-cyan); margin-bottom: 1rem;">⚡ Consola de Eventos del Módulo 14</h3>
+      <ul id="consola-mod14" class="console-log">
+        <li>Esperando eventos del laboratorio...</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="laboratorio.js"></script>
+</body>
+</html>

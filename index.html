@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anime.js v4 — Curso Profesional de Cero a Dominio Completo</title>
+  <meta name="description" content="Curso interactivo y exhaustivo basado al 100% en la documentación oficial de Anime.js v4.">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Importamos CDN de Anime.js v4 oficial o fallback -->
+  <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
+</head>
+<body>
+
+  <!-- NAVEGACIÓN SUPERIOR -->
+  <header class="top-navbar">
+    <div class="logo-group">
+      <span class="logo-badge">V4 ACADEMY</span>
+      <a href="index.html" class="logo-text">Anime.js <span>Masterclass</span></a>
+    </div>
+    <div class="nav-controls">
+      <div class="search-box">
+        <input type="text" id="search-modules" class="search-input" placeholder="Buscar módulo, API o concepto..." aria-label="Buscar lección">
+        <span class="search-icon">🔍</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- SECCIÓN HERO CON LABORATORIO DE PRESENTACIÓN -->
+  <section class="hero-banner">
+    <span class="hero-tag">BASADO EN LA DOCUMENTACIÓN OFICIAL ANIME.JS V4</span>
+    <h1 class="hero-title">Domina la Ingeniería Visual con <br><span class="gradient-text">Anime.js v4</span></h1>
+    <p class="hero-subtitle">
+      Explora los 17 módulos del curso con explicaciones profundas, tablas completas de parámetros, métodos y propiedades, y laboratorios interactivos ejecutables en tiempo real.
+    </p>
+
+    <!-- STAGE INTERACTIVO HERO -->
+    <div class="hero-interactive-stage">
+      <div class="stage-header">
+        <div class="stage-title">
+          <span>⚡ Laboratorio en Vivo — Demostración de Física y Transformaciones</span>
+        </div>
+        <div class="stage-controls">
+          <button id="btn-hero-play" class="btn-action btn-primary">▶ Ejecutar Animación</button>
+          <button id="btn-hero-morph" class="btn-action">🔄 Morphing Forma</button>
+          <button id="btn-hero-reset" class="btn-action">⏹ Reiniciar</button>
+        </div>
+      </div>
+      <div class="demo-canvas">
+        <div id="demo-shape" class="demo-shape"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO DE MÓDULOS POR NIVELES -->
+  <section class="modules-section">
+    <div class="section-header">
+      <div class="section-title">
+        <h2>Plan de Estudios Progresivo</h2>
+        <p>17 módulos estructurados en 5 niveles para dominar cada método de la API de Anime.js v4</p>
+      </div>
+      <div class="level-filters">
+        <button class="filter-btn active" data-level="all">Todos (17)</button>
+        <button class="filter-btn" data-level="1">Nivel 1: Principiante</button>
+        <button class="filter-btn" data-level="2">Nivel 2: Intermedio</button>
+        <button class="filter-btn" data-level="3">Nivel 3: Avanzado</button>
+        <button class="filter-btn" data-level="4">Nivel 4: Profesional</button>
+        <button class="filter-btn" data-level="5">Nivel 5: Dominio Completo</button>
+      </div>
+    </div>
+
+    <!-- GRILLA DE MÓDULOS -->
+    <div class="modules-grid">
+
+      <!-- MÓDULO 00 -->
+      <article class="module-card" data-level="1">
+        <div>
+          <div class="card-top">
+            <span class="module-number">MOD 00</span>
+            <span class="module-level-badge level-1">Nivel 1 • Principiante</span>
+          </div>
+          <h3>Bienvenida y Orientación</h3>
+          <p>Filosofía pedagógica, evolución de Anime.js hacia la versión 4 y arquitectura de los laboratorios interactivos.</p>
+          <div class="module-tags">
+            <span class="tag">Introducción</span>
+            <span class="tag">Arquitectura v4</span>
+            <span class="tag">Metodología</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="00-Bienvenida-y-Orientacion/index.html" class="btn-lab">Entrar al Laboratorio →</a>
+        </div>
+      </article>
+
+      <!-- MÓDULO 01 -->
+      <article class="module-card" data-level="1">
+        <div>
+          <div class="card-top">
+            <span class="module-number">MOD 01</span>
+            <span class="module-level-badge level-1">Nivel 1 • Principiante</span>
+          </div>
+          <h3>Getting Started (Instalación & Módulos)</h3>
+          <p>Instalación mediante NPM, CDN y ES Modules, tree-shaking en v4, e integración paso a paso con Vanilla JS y React Hooks.</p>
+          <div class="module-tags">
+            <span class="tag">Installation</span>
+            <span class="tag">ES Modules</span>
+            <span class="tag">Vanilla JS</span>
+            <span class="tag">React</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="01-Getting-Started/index.html" class="btn-lab">Entrar al Laboratorio →</a>
+        </div>
+      </article>
+
+      <!-- MÓDULO 02 -->
+      <article class="module-card" data-level="1">
+        <div>
+          <div class="card-top">
+            <span class="module-number">MOD 02</span>
+            <span class="module-level-badge level-1">Nivel 1 • Principiante</span>
+          </div>
+          <h3>Animation Core & Targets</h3>
+          <p>Selección de nodos DOM, propiedades animables (CSS, Transforms, Atributos), tipos de valores, funciones y Keyframes.</p>
+          <div class="module-tags">
+            <span class="tag">Targets</span>
+            <span class="tag">Transforms</span>
+            <span class="tag">Keyframes</span>
+            <span class="tag">Tween Parameters</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="02-Animation-Core/index.html" class="btn-lab">Entrar al Laboratorio →</a>
+        </div>
+      </article>
+
+      <!-- MÓDULO 03 -->
+      <article class="module-card" data-level="2">
+        <div>
+          <div class="card-top">
+            <span class="module-number">MOD 03</span>
+            <span class="module-level-badge level-2">Nivel 2 • Intermedio</span>
+          </div>
+          <h3>Timer & Playback Settings</h3>
+          <p>Parámetros de tiempo: delay, duration, loop, loopDelay, alternate, autoplay, frameRate y control de instancia (play, pause, seek).</p>
+          <div class="module-tags">
+            <span class="tag">Timer</span>
+            <span class="tag">Playback</span>
+            <span class="tag">frameRate</span>
+            <span class="tag">seek()</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="03-Timer-and-Playback/index.html" class="btn-lab">Entrar al Laboratorio →</a>
+        </div>
+      </article>
+
+      <!-- MÓDULO 04 -->
+      <article class="module-card" data-level="2">
+        <div>
+          <div class="card-top">
+            <span class="module-number">MOD 04</span>
+            <span class="module-level-badge level-2">Nivel 2 • Intermedio</span>
+          </div>
+          <h3>Easings & Física Spring</h3>
+          <p>Interpolación de curvas: Built-in Eases, Cubic Bézier, física elástica Spring, Linear, Steps, e interpolaciones irregulares.</p>
+          <div class="module-tags">
+            <span class="tag">Easings</span>
+            <span class="tag">Spring Physics</span>
+            <span class="tag">Cubic Bézier</span>
+            <span class="tag">Steps</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="04-Easings-and-Curves/index.html" class="btn-lab">Entrar al Laboratorio →</a>
+        </div>
+      </article>
+
+      <!-- MÓDULO 05 -->
+      <article class="module-card" data-level="2">
+        <div>
+          <div class="card-top">
+            <span class="module-number">MOD 05</span>
+            <span class="module-level-badge level-2">Nivel 2 • Intermedio</span>
+          </div>
+          <h3>Events & Callbacks</h3>
+          <p>Gestión del ciclo de vida con onBegin, onUpdate, onComplete, onLoop, y eventos dinámicos sincronizados como onScroll.</p>
+          <div class="module-tags">
+            <span class="tag">onUpdate</span>
+            <span class="tag">onComplete</span>
+            <span class="tag">onScroll</span>
+            <span class="tag">Lifecycle</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="05-Events-and-Callbacks/index.html" class="btn-lab">Entrar al Laboratorio →</a>
+        </div>
+      </article>
+
+      <!-- MÓDULO 06 -->
+      <article class="module-card" data-level="3">
+        <div>
+          <div class="card-top">
+            <span class="module-number">MOD 06</span>
+            <span class="module-level-badge level-3">Nivel 3 • Avanzado</span>
+          </div>
+          <h3>Timeline Orchestration</h3>
+          <p>Sincronización cinematográfica: agregar animaciones y timers, time position con offsets absolutos/relativos y WAAPI sync.</p>
+          <div class="module-tags">
+            <span class="tag">Timeline</span>
+            <span class="tag">Time Position</span>
+            <span class="tag">Offsets</span>
+            <span class="tag">WAAPI Sync</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="06-Timeline-Orchestration/index.html" class="btn-lab">Entrar al Laboratorio →</a>
+        </div>
+      </article>
+
+      <!-- MÓDULO 07 -->
+      <article class="module-card" data-level="3">
+        <div>
+          <div class="card-top">
+            <span class="module-number">MOD 07</span>
+            <span class="module-level-badge level-3">Nivel 3 • Avanzado</span>
+          </div>
+          <h3>Animatable Objects & JS Data</h3>
+          <p>Animación más allá del DOM: interpolación de objetos arbitrarios de JavaScript, estados de datos y renderizadores externos.</p>
+          <div class="module-tags">
+            <span class="tag">Animatable</span>
+            <span class="tag">JS Objects</span>
+            <span class="tag">State Motion</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="07-Animatable-Objects/index.html" class="btn-lab">Entrar al Laboratorio →</a>
+        </div>
+      </article>
+
+      <!-- MÓDULO 08 -->
+      <article class="module-card" data-level="3">
+        <div>
+          <div class="card-top">
+            <span class="module-number">MOD 08</span>
+            <span class="module-level-badge level-3">Nivel 3 • Avanzado</span>
+          </div>
+          <h3>SVG & Vector Motion</h3>
+          <p>Dominio vectorial con morphTo para morphing de siluetas, createDrawable para trazos en vivo y createMotionPath para curvas.</p>
+          <div class="module-tags">
+            <span class="tag">morphTo</span>
+            <span class="tag">createDrawable</span>
+            <span class="tag">createMotionPath</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="08-SVG-and-Paths/index.html" class="btn-lab">Entrar al Laboratorio →</a>
+        </div>
+      </article>
+
+      <!-- MÓDULO 09 -->
+      <article class="module-card" data-level="3">
+        <div>
+          <div class="card-top">
+            <span class="module-number">MOD 09</span>
+            <span class="module-level-badge level-3">Nivel 3 • Avanzado</span>
+          </div>
+          <h3>Text Animation (NEW en v4)</h3>
+          <p>Nueva API de tipografía en v4: segmentación avanzada con splitText y efecto de mezcla o desencriptado con scrambleText.</p>
+          <div class="module-tags">
+            <span class="tag">splitText</span>
+            <span class="tag">scrambleText</span>
+            <span class="tag">Typography</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="09-Text-Animation/index.html" class="btn-lab">Entrar al Laboratorio →</a>
+        </div>
+      </article>
+
+      <!-- MÓDULO 10 -->
+      <article class="module-card" data-level="4">
+        <div>
+          <div class="card-top">
+            <span class="module-number">MOD 10</span>
+            <span class="module-level-badge level-4">Nivel 4 • Profesional</span>
+          </div>
+          <h3>Draggable & Interacción Física</h3>
+          <p>Parámetros de ejes, límites de arrastre, callbacks táctiles y física de inercia con el módulo Draggable oficial.</p>
+          <div class="module-tags">
+            <span class="tag">Draggable</span>
+            <span class="tag">Axes Parameters</span>
+            <span class="tag">Inertia Physics</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="10-Draggable-and-Interaction/index.html" class="btn-lab">Entrar al Laboratorio →</a>
+        </div>
+      </article>
+
+      <!-- MÓDULO 11 -->
+      <article class="module-card" data-level="4">
+        <div>
+          <div class="card-top">
+            <span class="module-number">MOD 11</span>
+            <span class="module-level-badge level-4">Nivel 4 • Profesional</span>
+          </div>
+          <h3>Layout & FLIP Transitions</h3>
+          <p>Animaciones de diseño web dinámico, Layout ID, gestión de estados, métodos de Layout y cómo evitar Common Gotchas.</p>
+          <div class="module-tags">
+            <span class="tag">Layout API</span>
+            <span class="tag">FLIP</span>
+            <span class="tag">Layout ID</span>
+            <span class="tag">Responsive</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="11-Layout-and-Responsive/index.html" class="btn-lab">Entrar al Laboratorio →</a>
+        </div>
+      </article>
+
+      <!-- MÓDULO 12 -->
+      <article class="module-card" data-level="4">
+        <div>
+          <div class="card-top">
+            <span class="module-number">MOD 12</span>
+            <span class="module-level-badge level-4">Nivel 4 • Profesional</span>
+          </div>
+          <h3>Scope & Memory Management</h3>
+          <p>Encapsulamiento arquitectónico en v4: constructores de scope, aislamiento de selectores y prevención de fugas en SPAs.</p>
+          <div class="module-tags">
+            <span class="tag">Scope</span>
+            <span class="tag">Constructors</span>
+            <span class="tag">Memory Safety</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="12-Scope-and-Context/index.html" class="btn-lab">Entrar al Laboratorio →</a>
+        </div>
+      </article>
+
+      <!-- MÓDULO 13 -->
+      <article class="module-card" data-level="5">
+        <div>
+          <div class="card-top">
+            <span class="module-number">MOD 13</span>
+            <span class="module-level-badge level-5">Nivel 5 • Dominio Completo</span>
+          </div>
+          <h3>Utilities & Funciones Encadenables</h3>
+          <p>Las 24+ herramientas de v4: stagger, clamp, snap, lerp, mapRange, random, degToRad, cleanInlineStyles y chain-able utilities.</p>
+          <div class="module-tags">
+            <span class="tag">stagger()</span>
+            <span class="tag">lerp()</span>
+            <span class="tag">clamp()</span>
+            <span class="tag">random()</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="13-Utilities-and-Helpers/index.html" class="btn-lab">Entrar al Laboratorio →</a>
+        </div>
+      </article>
+
+      <!-- MÓDULO 14 -->
+      <article class="module-card" data-level="5">
+        <div>
+          <div class="card-top">
+            <span class="module-number">MOD 14</span>
+            <span class="module-level-badge level-5">Nivel 5 • Dominio Completo</span>
+          </div>
+          <h3>WAAPI & Engine Interno</h3>
+          <p>Aceleración por hardware con Web Animations API, diferencias con v4 y control total del bucle Engine (métodos y defaults).</p>
+          <div class="module-tags">
+            <span class="tag">WAAPI</span>
+            <span class="tag">Hardware GPU</span>
+            <span class="tag">Engine Loop</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="14-WAAPI-and-Engine/index.html" class="btn-lab">Entrar al Laboratorio →</a>
+        </div>
+      </article>
+
+      <!-- MÓDULO 15 -->
+      <article class="module-card" data-level="5">
+        <div>
+          <div class="card-top">
+            <span class="module-number">MOD 15</span>
+            <span class="module-level-badge level-5">Nivel 5 • Dominio Completo</span>
+          </div>
+          <h3>Adapters & Three.js (NEW en v4)</h3>
+          <p>Nueva API de adaptadores: integración 3D nativa con Three.js, Object properties, Extended transforms e Instanced meshes.</p>
+          <div class="module-tags">
+            <span class="tag">Adapters</span>
+            <span class="tag">Three.js</span>
+            <span class="tag">3D Transforms</span>
+            <span class="tag">Instanced Meshes</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="15-Adapters-and-Custom-Renderers/index.html" class="btn-lab">Entrar al Laboratorio →</a>
+        </div>
+      </article>
+
+      <!-- MÓDULO 16 -->
+      <article class="module-card" data-level="5">
+        <div>
+          <div class="card-top">
+            <span class="module-number">MOD 16</span>
+            <span class="module-level-badge level-5">Nivel 5 • Dominio Completo</span>
+          </div>
+          <h3>Proyecto Final & Masterclass</h3>
+          <p>Proyecto integrador completo aplicando Timelines, SVG Morphing, Text Scramble, Draggable y Layout en una interfaz de nivel producción.</p>
+          <div class="module-tags">
+            <span class="tag">Masterclass</span>
+            <span class="tag">Proyecto Capstone</span>
+            <span class="tag">UI Profesional</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="16-Proyecto-Final-Masterclass/index.html" class="btn-lab">Entrar al Laboratorio →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="ARQUITECTURA_CURSO_ANIMEJS_V4.md">Plan Arquitectónico</a>
+      <a href="https://animejs.com/documentation/" target="_blank" rel="noopener">Documentación Oficial v4</a>
+    </div>
+    <p>© 2026 Curso Profesional Anime.js v4 — Arquitectura Pedagógica Didáctica de Alto Nivel</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

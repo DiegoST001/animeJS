@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulo 07: Animatable Objects — Laboratorio Anime.js v4</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
+  <style>
+    .lab-container { max-width: 1200px; margin: 3rem auto; padding: 0 2rem; }
+    .lab-header { margin-bottom: 2.5rem; }
+    .lab-header a { color: var(--accent-primary); text-decoration: none; font-weight: 600; }
+    .lab-header h1 { font-size: 2.5rem; margin: 0.5rem 0; }
+    .card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 3rem; }
+    .example-card { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.8rem; }
+    .metric-box { display: flex; flex-direction: column; align-items: center; justify-content: center; background: var(--bg-surface); padding: 1.2rem; border-radius: var(--radius-sm); margin: 0.8rem 0; }
+    .metric-num { font-size: 2rem; font-weight: 800; color: var(--accent-primary); font-family: var(--font-mono); }
+    .metric-label { font-size: 0.85rem; color: var(--text-dim); }
+    .console-panel { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.5rem; }
+    .console-log { list-style: none; max-height: 150px; overflow-y: auto; font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+
+  <main class="lab-container">
+    <header class="lab-header">
+      <a href="../index.html">← Volver al Dashboard Central</a>
+      <h1>Módulo 07: Animatable Objects & Estado JS</h1>
+      <p>Laboratorio de interpolación de variables puras de JavaScript y Canvas 2D.</p>
+    </header>
+
+    <div class="card-grid">
+      <!-- CONTADORES SAAS -->
+      <section class="example-card">
+        <h3>1. Dashboard de Contadores SaaS</h3>
+        <p>Anima objetos numéricos y refleja el valor en la pantalla en cada fotograma.</p>
+        <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.8rem;">
+          <div class="metric-box">
+            <span id="lbl-ingresos" class="metric-num">$0</span>
+            <span class="metric-label">MRR Anual</span>
+          </div>
+          <div class="metric-box">
+            <span id="lbl-clientes" class="metric-num">0</span>
+            <span class="metric-label">Clientes</span>
+          </div>
+          <div class="metric-box">
+            <span id="lbl-retencion" class="metric-num">0%</span>
+            <span class="metric-label">Retención</span>
+          </div>
+        </div>
+        <button id="btn-run-contadores" class="btn-action btn-primary">▶ Interpolar Métricas</button>
+      </section>
+
+      <!-- CANVAS DEMO -->
+      <section class="example-card">
+        <h3>2. Animación en Lienzo HTML5 Canvas 2D</h3>
+        <p>Anima coordenadas abstractas (x, radio) y las dibuja sobre un Canvas.</p>
+        <div style="text-align: center; margin: 1rem 0;">
+          <canvas id="canvas-demo" width="400" height="120" style="background: var(--bg-surface); border-radius: 8px; border: 1px solid var(--border-subtle);"></canvas>
+        </div>
+        <button id="btn-run-canvas" class="btn-action btn-primary">▶ Animar Objeto en Canvas</button>
+      </section>
+    </div>
+
+    <section class="console-panel">
+      <h3 style="color: var(--accent-cyan); margin-bottom: 1rem;">⚡ Consola de Eventos del Módulo 07</h3>
+      <ul id="consola-mod07" class="console-log">
+        <li>Esperando eventos del laboratorio...</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="laboratorio.js"></script>
+</body>
+</html>

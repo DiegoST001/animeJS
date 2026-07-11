@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulo 08: SVG & Paths — Laboratorio Anime.js v4</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
+  <style>
+    .lab-container { max-width: 1200px; margin: 3rem auto; padding: 0 2rem; }
+    .lab-header { margin-bottom: 2.5rem; }
+    .lab-header a { color: var(--accent-primary); text-decoration: none; font-weight: 600; }
+    .lab-header h1 { font-size: 2.5rem; margin: 0.5rem 0; }
+    .card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 3rem; }
+    .example-card { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.8rem; }
+    .svg-container { height: 160px; display: flex; align-items: center; justify-content: center; background: var(--bg-surface); border-radius: var(--radius-sm); margin: 1.2rem 0; position: relative; }
+    .console-panel { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.5rem; }
+    .console-log { list-style: none; max-height: 150px; overflow-y: auto; font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+
+  <main class="lab-container">
+    <header class="lab-header">
+      <a href="../index.html">← Volver al Dashboard Central</a>
+      <h1>Módulo 08: SVG & Paths</h1>
+      <p>Laboratorio interactivo de dibujo vectorial en vivo (Line Drawing) y seguimiento de curvas.</p>
+    </header>
+
+    <div class="card-grid">
+      <!-- LINE DRAWING -->
+      <section class="example-card">
+        <h3>1. Dibujo Vectorial en Vivo (SVG Line Drawing)</h3>
+        <p>Anima la longitud de trazo de un path SVG para simular escritura con pluma.</p>
+        <div class="svg-container">
+          <svg id="svg-check" width="80" height="80" viewBox="0 0 100 100">
+            <path d="M20 50 L45 75 L80 25" fill="none" stroke="var(--accent-primary)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <button id="btn-run-draw" class="btn-action btn-primary">▶ Dibujar Icono SVG</button>
+      </section>
+
+      <!-- MOTION PATH -->
+      <section class="example-card">
+        <h3>2. Trayectoria por Curva (SVG Motion Path)</h3>
+        <p>El elemento se desplaza y auto-orienta siguiendo la línea guía.</p>
+        <div class="svg-container" style="justify-content: flex-start; padding: 1rem;">
+          <svg width="300" height="120" viewBox="0 0 300 120">
+            <path id="ruta-curva" d="M 20 60 Q 150 -30 280 60" fill="none" stroke="var(--border-subtle)" stroke-dasharray="4"/>
+            <circle id="satelite-svg" cx="0" cy="0" r="10" fill="var(--accent-cyan)"/>
+          </svg>
+        </div>
+        <button id="btn-run-path" class="btn-action btn-primary">▶ Seguir Trayectoria</button>
+      </section>
+    </div>
+
+    <section class="console-panel">
+      <h3 style="color: var(--accent-cyan); margin-bottom: 1rem;">⚡ Consola de Eventos del Módulo 08</h3>
+      <ul id="consola-mod08" class="console-log">
+        <li>Esperando eventos del laboratorio...</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="laboratorio.js"></script>
+</body>
+</html>

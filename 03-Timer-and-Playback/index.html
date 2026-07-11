@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulo 03: Timer and Playback Settings — Laboratorio Anime.js v4</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
+  <style>
+    .lab-container { max-width: 1200px; margin: 3rem auto; padding: 0 2rem; }
+    .lab-header { margin-bottom: 2.5rem; }
+    .lab-header a { color: var(--accent-primary); text-decoration: none; font-weight: 600; }
+    .lab-header h1 { font-size: 2.5rem; margin: 0.5rem 0; }
+    .card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 3rem; }
+    .example-card { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.8rem; }
+    .demo-zone { height: 160px; display: flex; align-items: center; justify-content: flex-start; padding: 1rem; background: var(--bg-surface); border-radius: var(--radius-sm); margin: 1.2rem 0; }
+    .box-demo { width: 56px; height: 56px; background: var(--accent-gradient); border-radius: 12px; }
+    .controls-row { display: flex; gap: 0.8rem; flex-wrap: wrap; margin-top: 1rem; }
+    .range-seek { width: 100%; margin: 1rem 0; accent-color: var(--accent-primary); cursor: pointer; }
+    .console-panel { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.5rem; }
+    .console-log { list-style: none; max-height: 150px; overflow-y: auto; font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+
+  <main class="lab-container">
+    <header class="lab-header">
+      <a href="../index.html">← Volver al Dashboard Central</a>
+      <h1>Módulo 03: Timer & Playback Settings</h1>
+      <p>Laboratorio interactivo de control temporal en vivo (play, pause, seek) y frameRate.</p>
+    </header>
+
+    <div class="card-grid">
+      <!-- REPRODUCTOR EN VIVO DEMO -->
+      <section class="example-card">
+        <h3>1. Reproductor de Control en Vivo</h3>
+        <p>Usa los botones o arrastra la barra para saltar a cualquier instante (seek).</p>
+        <div class="demo-zone">
+          <div id="caja-reproductor" class="box-demo"></div>
+        </div>
+        <input type="range" id="slider-seek" class="range-seek" min="0" max="100" value="0">
+        <div class="controls-row">
+          <button id="btn-play" class="btn-action btn-primary">▶ Play</button>
+          <button id="btn-pause" class="btn-action">⏸ Pause</button>
+          <button id="btn-restart" class="btn-action">⏹ Restart</button>
+        </div>
+      </section>
+
+      <!-- STOP MOTION DEMO -->
+      <section class="example-card">
+        <h3>2. Efecto Artístico Stop-Motion (frameRate: 12)</h3>
+        <p>Demuestra cómo limitar los refrescos por segundo para crear estéticas retro o ahorrar CPU.</p>
+        <div class="demo-zone">
+          <div id="caja-retro" class="box-demo" style="background: linear-gradient(135deg, #ff9f43, #ee5253);"></div>
+        </div>
+        <button id="btn-stopmotion" class="btn-action btn-primary">▶ Animación a 12 FPS</button>
+      </section>
+    </div>
+
+    <section class="console-panel">
+      <h3 style="color: var(--accent-cyan); margin-bottom: 1rem;">⚡ Consola de Eventos del Módulo 03</h3>
+      <ul id="consola-mod03" class="console-log">
+        <li>Esperando eventos del laboratorio...</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="laboratorio.js"></script>
+</body>
+</html>

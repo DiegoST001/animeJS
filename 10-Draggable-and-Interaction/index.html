@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulo 10: Draggable & Interaction — Laboratorio Anime.js v4</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
+  <style>
+    .lab-container { max-width: 1200px; margin: 3rem auto; padding: 0 2rem; }
+    .lab-header { margin-bottom: 2.5rem; }
+    .lab-header a { color: var(--accent-primary); text-decoration: none; font-weight: 600; }
+    .lab-header h1 { font-size: 2.5rem; margin: 0.5rem 0; }
+    .card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 3rem; }
+    .example-card { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.8rem; }
+    .drag-zone { height: 180px; position: relative; background: var(--bg-surface); border-radius: var(--radius-sm); margin: 1.2rem 0; overflow: hidden; border: 1px dashed var(--border-subtle); }
+    .box-drag { width: 70px; height: 70px; background: var(--accent-gradient); border-radius: 12px; position: absolute; top: 50px; left: 50px; cursor: grab; display: flex; align-items: center; justify-content: center; font-weight: 700; color: #fff; user-select: none; }
+    .box-drag:active { cursor: grabbing; }
+    .slider-track { height: 12px; background: var(--bg-card-hover); border-radius: 6px; position: absolute; top: 80px; left: 30px; right: 30px; }
+    .slider-thumb { width: 36px; height: 36px; background: var(--accent-cyan); border-radius: 50%; position: absolute; top: -12px; left: 0px; cursor: grab; }
+    .console-panel { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.5rem; }
+    .console-log { list-style: none; max-height: 150px; overflow-y: auto; font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+
+  <main class="lab-container">
+    <header class="lab-header">
+      <a href="../index.html">← Volver al Dashboard Central</a>
+      <h1>Módulo 10: Draggable & Interaction</h1>
+      <p>Laboratorio interactivo de arrastre con elevación táctil (onGrab/onRelease) y restricción de ejes.</p>
+    </header>
+
+    <div class="card-grid">
+      <!-- ARRASTRE LIBRE 2D -->
+      <section class="example-card">
+        <h3>1. Arrastre Libre 2D con Elevación</h3>
+        <p>Haz clic y arrastra la tarjeta libremente. Al soltar, rebota con física Spring.</p>
+        <div class="drag-zone">
+          <div id="caja-drag-libre" class="box-drag">DRAG</div>
+        </div>
+      </section>
+
+      <!-- RESTRICTO EJE X -->
+      <section class="example-card">
+        <h3>2. Slider Restringido al Eje Horizontal (X)</h3>
+        <p>El control desliza exclusivamente en el plano horizontal sobre el riel.</p>
+        <div class="drag-zone">
+          <div class="slider-track">
+            <div id="thumb-slider-x" class="slider-thumb"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="console-panel">
+      <h3 style="color: var(--accent-cyan); margin-bottom: 1rem;">⚡ Consola de Eventos del Módulo 10</h3>
+      <ul id="consola-mod10" class="console-log">
+        <li>Esperando eventos del laboratorio...</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="laboratorio.js"></script>
+</body>
+</html>

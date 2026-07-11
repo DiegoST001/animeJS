@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulo 01: Getting Started — Laboratorio Anime.js v4</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
+  <style>
+    .lab-container { max-width: 1200px; margin: 3rem auto; padding: 0 2rem; }
+    .lab-header { margin-bottom: 2.5rem; }
+    .lab-header a { color: var(--accent-primary); text-decoration: none; font-weight: 600; }
+    .lab-header h1 { font-size: 2.5rem; margin: 0.5rem 0; }
+    .card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 3rem; }
+    .example-card { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.8rem; }
+    .demo-zone { height: 170px; display: flex; align-items: center; justify-content: center; gap: 1rem; background: var(--bg-surface); border-radius: var(--radius-sm); margin: 1.2rem 0; }
+    .box-demo { width: 48px; height: 48px; background: var(--accent-gradient); border-radius: 10px; }
+    .console-panel { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.5rem; }
+    .console-log { list-style: none; max-height: 150px; overflow-y: auto; font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+
+  <main class="lab-container">
+    <header class="lab-header">
+      <a href="../index.html">← Volver al Dashboard Central</a>
+      <h1>Módulo 01: Getting Started (Installation & Módulos)</h1>
+      <p>Laboratorio interactivo de selección Vanilla JS y simulación de limpieza en React Hooks.</p>
+    </header>
+
+    <div class="card-grid">
+      <!-- VANILLA JS DEMO -->
+      <section class="example-card">
+        <h3>1. Selección y Stagger en Vanilla JS</h3>
+        <p>Demuestra cómo seleccionar múltiples elementos con una clase común y escalonar su tiempo.</p>
+        <div class="demo-zone">
+          <div class="box-demo caja-vanilla"></div>
+          <div class="box-demo caja-vanilla"></div>
+          <div class="box-demo caja-vanilla"></div>
+        </div>
+        <button id="btn-run-vanilla" class="btn-action btn-primary">▶ Ejecutar Secuencia Vanilla</button>
+      </section>
+
+      <!-- SIMULADOR REACT DEMO -->
+      <section class="example-card">
+        <h3>2. Simulador de Limpieza en React (useEffect Cleanup)</h3>
+        <p>Demuestra cómo montar, animar y desmontar de forma segura liberando la memoria.</p>
+        <div id="zona-react-demo" class="demo-zone">
+          <p style="color: var(--text-dim);">Componente desmontado.</p>
+        </div>
+        <div style="display: flex; gap: 1rem;">
+          <button id="btn-montar-react" class="btn-action btn-primary">⚡ Montar Componente</button>
+          <button id="btn-desmontar-react" class="btn-action">🛑 Desmontar & Limpiar</button>
+        </div>
+      </section>
+    </div>
+
+    <!-- CONSOLA DE EVENTOS -->
+    <section class="console-panel">
+      <h3 style="color: var(--accent-cyan); margin-bottom: 1rem;">⚡ Consola de Eventos del Módulo 01</h3>
+      <ul id="consola-mod01" class="console-log">
+        <li>Esperando eventos del laboratorio...</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="laboratorio.js"></script>
+</body>
+</html>

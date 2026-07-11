@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulo 12: Scope & Context — Laboratorio Anime.js v4</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
+  <style>
+    .lab-container { max-width: 1200px; margin: 3rem auto; padding: 0 2rem; }
+    .lab-header { margin-bottom: 2.5rem; }
+    .lab-header a { color: var(--accent-primary); text-decoration: none; font-weight: 600; }
+    .lab-header h1 { font-size: 2.5rem; margin: 0.5rem 0; }
+    .card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 3rem; }
+    .example-card { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.8rem; }
+    .widget-box { padding: 1.5rem; background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); margin: 1rem 0; }
+    .box-demo { width: 44px; height: 44px; background: var(--accent-gradient); border-radius: 10px; margin: 0.5rem 0; }
+    .console-panel { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.5rem; }
+    .console-log { list-style: none; max-height: 150px; overflow-y: auto; font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+
+  <main class="lab-container">
+    <header class="lab-header">
+      <a href="../index.html">← Volver al Dashboard Central</a>
+      <h1>Módulo 12: Scope & Context</h1>
+      <p>Laboratorio de encapsulamiento de selectores CSS en widgets y limpieza de memoria.</p>
+    </header>
+
+    <div class="card-grid">
+      <!-- WIDGET A -->
+      <section class="example-card">
+        <h3>1. Widget A (Ámbito Aislado)</h3>
+        <p>Ambos widgets contienen elementos con la misma clase: <code>.caja-comun</code>.</p>
+        <div id="widget-a" class="widget-box">
+          <div class="box-demo caja-comun"></div>
+          <div class="box-demo caja-comun"></div>
+        </div>
+        <button id="btn-anim-widget-a" class="btn-action btn-primary">▶ Animar Scope Widget A</button>
+      </section>
+
+      <!-- WIDGET B -->
+      <section class="example-card">
+        <h3>2. Widget B (Ámbito Aislado)</h3>
+        <p>Activa este scope sin que altere a las cajas del Widget A.</p>
+        <div id="widget-b" class="widget-box">
+          <div class="box-demo caja-comun" style="background: linear-gradient(135deg, #00d2ff, #3a7bd5);"></div>
+          <div class="box-demo caja-comun" style="background: linear-gradient(135deg, #00d2ff, #3a7bd5);"></div>
+        </div>
+        <button id="btn-anim-widget-b" class="btn-action btn-primary">▶ Animar Scope Widget B</button>
+      </section>
+    </div>
+
+    <div style="text-align: center; margin-bottom: 2rem;">
+      <button id="btn-revert-todo" class="btn-action">🧹 Ejecutar Revert (Limpiar Todos los Estilos)</button>
+    </div>
+
+    <section class="console-panel">
+      <h3 style="color: var(--accent-cyan); margin-bottom: 1rem;">⚡ Consola de Eventos del Módulo 12</h3>
+      <ul id="consola-mod12" class="console-log">
+        <li>Esperando eventos del laboratorio...</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="laboratorio.js"></script>
+</body>
+</html>

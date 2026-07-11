@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulo 11: Layout & Responsive — Laboratorio Anime.js v4</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
+  <style>
+    .lab-container { max-width: 1200px; margin: 3rem auto; padding: 0 2rem; }
+    .lab-header { margin-bottom: 2.5rem; }
+    .lab-header a { color: var(--accent-primary); text-decoration: none; font-weight: 600; }
+    .lab-header h1 { font-size: 2.5rem; margin: 0.5rem 0; }
+    .card-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; margin-bottom: 3rem; }
+    .example-card { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.8rem; }
+    #flip-container { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.5rem 0; }
+    #flip-container.modo-lista { grid-template-columns: 1fr; }
+    .flip-item { background: var(--bg-surface); border: 1px solid var(--border-subtle); padding: 1.2rem; border-radius: var(--radius-sm); font-weight: 600; display: flex; align-items: center; justify-content: space-between; }
+    .console-panel { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.5rem; }
+    .console-log { list-style: none; max-height: 150px; overflow-y: auto; font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+
+  <main class="lab-container">
+    <header class="lab-header">
+      <a href="../index.html">← Volver al Dashboard Central</a>
+      <h1>Módulo 11: Layout & Responsive</h1>
+      <p>Laboratorio de transiciones estructurales FLIP entre vista en Cuadrícula (Grid) y vista en Lista.</p>
+    </header>
+
+    <div class="card-grid">
+      <section class="example-card">
+        <h3>1. Transición Dinámica Grid ↔ Lista (Técnica FLIP)</h3>
+        <p>Al alternar la clase CSS, el script calcula el delta geométrico y anima el viaje de cada celda.</p>
+        <button id="btn-toggle-grid" class="btn-action btn-primary" style="margin-bottom: 1rem;">🔀 Alternar Layout (Grid / Lista)</button>
+        <div id="flip-container">
+          <div class="flip-item"><span>Tarjeta Componente 1</span> <small style="color: var(--accent-cyan);">UI</small></div>
+          <div class="flip-item"><span>Tarjeta Componente 2</span> <small style="color: var(--accent-cyan);">UX</small></div>
+          <div class="flip-item"><span>Tarjeta Componente 3</span> <small style="color: var(--accent-cyan);">SaaS</small></div>
+        </div>
+      </section>
+    </div>
+
+    <section class="console-panel">
+      <h3 style="color: var(--accent-cyan); margin-bottom: 1rem;">⚡ Consola de Eventos del Módulo 11</h3>
+      <ul id="consola-mod11" class="console-log">
+        <li>Esperando eventos del laboratorio...</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="laboratorio.js"></script>
+</body>
+</html>
